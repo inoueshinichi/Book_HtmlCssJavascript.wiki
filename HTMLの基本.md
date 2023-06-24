@@ -54,6 +54,7 @@
   <meta name="viewport" content="width=device-width">
   <meta name="description" content="Webページの説明">
   <meta name="keywords" content="会員,登録">
+  
   <title>タイトル</title>
 </head>
 <body>
@@ -71,5 +72,14 @@
 + Webページの説明を制定する`<meta name="description" content="[DESCRIPTION]">`
 + Webページに関するキーワード,タグを付与する`<meta name="keyword" content="[KEYWORD,TAG]">
 
-
-
+### OGP(Open Graph Protocol)
+SNSでWebページがシェアされた際に, 画像とタイトルを表示させるための指定.<br>
+```
+<meta property="og:local" content="ja_JP" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="H20 space - HTML初心者の勉強ページ" />
+<meta property="og:description" content="技術者がWeb技術であるHTMLを学んでいます." />
+<meta property="og:url" content="http://localhost:80/index" />
+<meta property="og:site_name" content="H20 space" />
+<meta property="og:image" content="http:/localhost:80/image/test_ogp.png" />
+```
