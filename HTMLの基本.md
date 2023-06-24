@@ -59,4 +59,9 @@
 </body>
 </html>
 ```
++ HTMLのバージョンを示す`<DOCTYPE>`
++ HTML文書であることを示す`<html>`
++ Webブラウザーに表示される内容を示す`<body>`
++ 表示されない内容を指定する`<head>`
++ 文字コードを設定する`<meta charset=[CHARSET]>`
 
