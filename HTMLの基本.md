@@ -52,6 +52,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width">
+  <meta name="description" content="Webページの説明">
+  <meta name="keywords" content="会員,登録">
   <title>タイトル</title>
 </head>
 <body>
@@ -64,4 +66,10 @@
 + Webブラウザーに表示される内容を示す`<body>`
 + 表示されない内容を指定する`<head>`
 + 文字コードを設定する`<meta charset=[CHARSET]>`
++ ビューポートを設定する`<meta name="viewport" content="width=device-width">`
++ Webページのタイトルを指定する`<title>`
++ Webページの説明を制定する`<meta name="description" content="[DESCRIPTION]">`
++ Webページに関するキーワード,タグを付与する`<meta name="keyword" content="[KEYWORD,TAG]">
+
+
 
