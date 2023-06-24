@@ -45,5 +45,18 @@
 | reset | リセットボタン. フォームに入力した内容をクリアする. |
 | button | JavaScriptと組合せて使用する. |
 
+## HTMLの決まり文句
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width">
+  <title>タイトル</title>
+</head>
+<body>
 
+</body>
+</html>
+```
 
