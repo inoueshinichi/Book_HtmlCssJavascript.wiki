@@ -83,3 +83,14 @@ SNSでWebページがシェアされた際に, 画像とタイトルを表示さ
 <meta property="og:site_name" content="H20 space" />
 <meta property="og:image" content="http:/localhost:80/image/test_ogp.png" />
 ```
+
+| Name | Contents |
+| :-- | :-- |
+| og:local | 言語. 日本語サイトなら「ja_JP」|
+| og:type | Webページの種類. 「website」や「article」を指定. |
+| og:title | ページタイトル. \<title\>要素と同じで構わない. |
+| og:description | 説明. \<meta name="description"\>と同じで構わない. |
+| og:url | ページのURL |
+| og:site_name | サイト名 |
+| og:image | サムネイル画像 |
+
