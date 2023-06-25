@@ -111,4 +111,22 @@ style.css
 ~
 ```
 
+### 背景色の指定(background-color)
+16色を指定可能  
++ black
++ gray
++ silver
++ white
++ blue
++ navy
++ teal
++ green
++ lime
++ aqua
++ yellow
++ red
++ fuchsia
++ olive
++ purple
++ maroon
 
