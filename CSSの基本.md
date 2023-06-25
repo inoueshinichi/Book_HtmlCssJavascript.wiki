@@ -112,7 +112,7 @@ style.css
 ```
 
 ### 背景色の指定(background-color)
-16色を指定可能  
+#### 規定色: 16色を指定可能  
 + black
 + gray
 + silver
@@ -129,4 +129,14 @@ style.css
 + olive
 + purple
 + maroon
+
+#### RGB指定
++ `rgb(Red, Green, Blue)`
++ 0~255, or 0%~100%
+
+#### 16進数指定
++ ff : 255
++ 0 : 00
++ 51 : 33
++ `#ff0033`
 
