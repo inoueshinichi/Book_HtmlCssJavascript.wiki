@@ -72,3 +72,23 @@
   ...
 }
 ```
+```
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <meta name="description" content="これはHTMLの勉強用ページ">
+    <meta name="keywords" content="Tutorial,Learning">
+
+    <style>
+        h1 {
+            font-size: 24px;
+            margin: 0;
+        }
+        p {
+            font-size: 14px;
+        }
+    </style>
+    
+    <title>入会申し込み</title>
+</head>
+```
