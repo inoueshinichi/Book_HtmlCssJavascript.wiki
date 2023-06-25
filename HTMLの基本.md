@@ -103,7 +103,8 @@ SNSでWebページがシェアされた際に, 画像とタイトルを表示さ
 ### id属性とclass属性の使い分け
 + id属性もclass属性も要素を見分ける印として使用する
 + 最も大きな違いは1ページで使用できる回数(id属性:1回/ページ, class属性:複数回/ページ)
-+ 近年, CSS用:class属性, JavaScript用:id属性
++ 基本方針 CSS用:class属性, JavaScript用:id属性
+
 
 
 
