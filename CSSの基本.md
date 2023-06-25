@@ -98,7 +98,17 @@
 ```
 <head>
   <title>入会申し込み</title>
-  <link rel="stylesheet" href="./path/to/[FILE].css">
+  <link rel="stylesheet" [type="text/css"] href="./path/to/[FILE].css">
 </head>
-
 ```
++ あとから読み込むCSSファイルの内容のほうが優先度が高い(当たり前の話)
+
+### @import (CSSからCSSを参照する)
++ スタイルシートに依存関係をもたせる
+style.css  
+```
+@import url(path/to/[FILE].css)
+~
+```
+
+
