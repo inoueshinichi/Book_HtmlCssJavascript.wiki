@@ -58,6 +58,17 @@
 | vmax | ビューポートの高さまたは幅で大きい方の1/100 |
 
 ### ショートバンドプロパティ
-+ `style="margin: 50;"`は, `style="margin-top: 50px; margin-left: 50px; margin-bottom: 50px; margin-right: 50px"`
++ `style="margin: 50;"`は, `style="margin-top: 50px; margin-left: 50px; margin-bottom: 50px; margin-right: 50px"`の簡易表示
 + `margin: 上の余白 右の余白 下の余白 左の余白;`(上下左右をすべて指定するパターン)
 + `margin: 上の余白 左右の余白 下の余白;`(左右をまとめて指定するパターン)
++ `margin: 上下の余白 左右の余白;`(上下と左右をまとめて指定するパターン)
++ `margin: 上下左右の余白;`(上下左右をまとめて指定するパターン)
+
+### \<header\>要素内での\<style\>属性(CSS)の書式(**内部参照**)
+```
+セレクター {
+  プロパティ: 値;
+  プロパティ: 値;
+  ...
+}
+```
