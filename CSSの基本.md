@@ -59,3 +59,5 @@
 
 ### ショートバンドプロパティ
 + `style="margin: 50;"`は, `style="margin-top: 50px; margin-left: 50px; margin-bottom: 50px; margin-right: 50px"`
++ `margin: 上の余白 右の余白 下の余白 左の余白;`(上下左右をすべて指定するパターン)
++ `margin: 上の余白 左右の余白 下の余白;`(左右をまとめて指定するパターン)
