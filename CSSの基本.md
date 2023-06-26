@@ -5,7 +5,7 @@
 
 ## グローバル属性
 ### 主要
-| Name | Contents |
+| Property | Contents |
 | :-- | :-- |
 | id | idを指定する |
 | class | クラスを指定する |
@@ -58,7 +58,8 @@
 | vmax | ビューポートの高さまたは幅で大きい方の1/100 |
 
 ### ショートバンドプロパティ
-+ `style="margin: 50;"`は, `style="margin-top: 50px; margin-left: 50px; margin-bottom: 50px; margin-right: 50px"`の簡易表示
++ スタイル属性の簡易表示方法
++ `style="margin: 50px;"`は,`style="margin-top: 50px; margin-left: 50px; margin-bottom: 50px; margin-right: 50px"`
 + `margin: 上の余白 右の余白 下の余白 左の余白;`(上下左右をすべて指定するパターン)
 + `margin: 上の余白 左右の余白 下の余白;`(左右をまとめて指定するパターン)
 + `margin: 上下の余白 左右の余白;`(上下と左右をまとめて指定するパターン)
@@ -150,4 +151,34 @@ style.css
 + 彩度,明度 : 0% ~ 100%
 + 透明度 : 0 ~ 1.0
 
+### border属性
+枠線を決める  
++ `border: 枠線の幅 枠線の種類 枠線の色;`
++ `border`属性は下記のショートバンド
+1. `border-width` 枠線の幅
+2. `border-style` 枠線の種類
+3. `border-color` 枠線の色
+
+#### 上下左右の属性
++ border-top 上部の枠線
++ border-right 右側の枠線
++ border-bottom 下部の枠線
++ border-left 左側の枠線
++ `border-[DIRECTION]-width` 枠線の幅
++ `border-[DIRECTION]-style` 枠線の種類
++ `border-[DIRECTION]-color` 枠線の色
+
+### padding属性
+要素内側の余白を決める. (外側はmargin)  
++ `style="padding: 20px;"`
+```
+ -----------------------------
+ |           ↕ margin        |
+ | ---------border---------- |
+ | |         ↕ padding     | |
+ | |       [Element]       | |
+ | |                       | |
+ | ------------------------- |
+ -----------------------------
+```
 
