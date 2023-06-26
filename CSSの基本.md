@@ -183,5 +183,11 @@ style.css
 + 彩度,明度 : 0% ~ 100%
 + 透明度 : 0 ~ 1.0
 
-
+### box-shadowプロパティ ドロップシャドウを掛ける
++ `box-shadow: x位置 y位置 ぼかし 色`
+```
+button {
+  box-shadow: 0 0 8px rgba(0,0,0,.4);
+}
+```
 
