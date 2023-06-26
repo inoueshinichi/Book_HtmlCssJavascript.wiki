@@ -140,7 +140,7 @@
 + スタイルシートに依存関係をもたせる
 style.css  
 ```
-@import url(path/to/[FILE].css)
+@import url(path/to/[FILE].css);
 ~
 ```
 
@@ -202,5 +202,11 @@ button {
 + ブロック(block)・・・改行される
 + ノン(none)・・・表示させない
 + `display: [inline|block|none]`
+
+### 文字の太さを調整する font-weightプロパティ
++ 100~900までの100ずつの単位
++ normal, bold, lighter, bolderの4種類
++ 標準は400のnormal
++ フォントデータが設定されていないと, font-weightプロパティを設定しても無効になる.
 
 
