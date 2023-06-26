@@ -197,4 +197,10 @@ button {
 <input type="..." id="..."...>
 ```
 
+### 表示方法を設定する displayプロパティ
++ インライン(inline)・・・改行されない
++ ブロック(block)・・・改行される
++ ノン(none)・・・表示させない
++ `display: [inline|block|none]`
+
 
