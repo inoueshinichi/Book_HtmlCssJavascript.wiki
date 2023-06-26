@@ -104,7 +104,11 @@ SNSでWebページがシェアされた際に, 画像とタイトルを表示さ
 + 最も大きな違いは1ページで使用できる回数(id属性:1回/ページ, class属性:複数回/ページ)
 + 基本方針 CSS用:class属性, JavaScript用:id属性
 
-
-
+## 注意書きを設定する
++ `<span class="required">注意書きラベル名</span>`
+```
+<label for="mymail">メールアドレス <span class="required">必須</span></label>
+<input id="mymail" type="email" name="mymail">
+```
 
 
