@@ -244,4 +244,13 @@ dev {
 6. idセレクター
 7. style属性によるインライン指定
 
-
+### 要素を回り込ませる `float`
++ left
++ right
++ none(デフォルト)
+```
+.description img {
+    float: left;
+    margin: 0 10px 10 px 0;
+}
+```
