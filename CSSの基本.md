@@ -221,5 +221,11 @@ button {
 | 属性セレクター | \[type\] {<br>}<br>\[type='text'\] {<br>} | 特定の属性で指定する. 属性の値で指定もできる. <br>`<input type="text" name="myname">` |
 | 疑似クラスセレクター | p:first-child {<br>}<br>p:last-child {<br>} | 特定の条件を満たした要素を指定できる.<br>:の後に条件式を入れる |
 | 子孫セレクター | .container p {<br>} | 「ある要素の中の要素」など階層構造になっている要素を指定できる. 例は, class="container"プロパティを持つ要素に囲まれた/<p/>要素に対して適用される.<br>子孫セレクターは下記の様に, いくつも重ねることができる.<br>`.container p span .active` |
+| 子セレクター | .container>span {<br>} | `>`でつなぐ. name="container"プロパティを持つ要素の最初のspan要素を指定する |
+| 隣接セレクター | h1+p {<br>} | 「隣り合っている要素」に対して適用する.<br>"""<h1>COCOA</h1>
+<p>ここが対象</p>
+<p>ここは対象でない</p>
+"""
+|
 
 
