@@ -218,4 +218,4 @@ button {
 | クラスセレクター(2) | p.required {<br>} | 指定要素のclass属性による指定 |
 | idセレクター(1) | #id {<br>} | id属性を指定したセレクター. |
 | idセレクター(2) | p#id {<br>} | 指定要素のid属性による指定 |
-| 属性セレクター | \[type\] {<br>}<br>\[type='text'\] {<br>} | 特定の属性で指定する. `<input type="text" name="myname"> |
+| 属性セレクター | \[type\] {<br>}<br>\[type='text'\] {<br>} | 特定の属性で指定する. 属性の値で指定もできる. <br>`<input type="text" name="myname">` |
