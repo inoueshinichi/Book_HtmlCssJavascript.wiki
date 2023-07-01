@@ -224,4 +224,14 @@ button {
 | 子セレクター | .container>span {<br>} | `>`でつなぐ. name="container"プロパティを持つ要素の最初のspan要素を指定する |
 | 隣接セレクター | h1+p {<br>} | 「隣り合っている要素」に対して適用する.<br>\<h1\>COCOA\</h1\><br>\<p\>ここが対象\</p\><br>\<p\>ここは対象でない\</p\> |
 
-
+### CSSの詳細度(Speciality)
++ CSSは「よりその要素を詳細に示したものを優先する」というルールの元でスタイルが要素に適用される
++ 下記の`<div class="container">`に対するCSSスタイルを適用する場合, `dev`より`container`が優先される!
+```
+.container {
+    marign: 0;
+}
+dev {
+    margin: 10px;
+}
+```
