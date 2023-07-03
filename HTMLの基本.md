@@ -94,7 +94,12 @@ SNSでWebページがシェアされた際に, 画像とタイトルを表示さ
 | og:site_name | サイト名 |
 | og:image | サムネイル画像 |
 
-### 現実的なHTMLテンプレート
+### Bootstrap(global designed css)
+
+### jQuery(html event driven handler)
+
+
+## 現実的なHTMLテンプレート
 ```
 <!DOCTYPE html>
 <html>
