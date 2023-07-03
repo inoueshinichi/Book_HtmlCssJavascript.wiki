@@ -255,3 +255,29 @@ dev {
 }
 ```
 + 回り込みを指定した要素以降の要素も全て回り込んでしまうので, プロパティ`clear`で解除する.
+
+### リストの行頭(文字/画像)を指定する `list-style`
++ `list-style: スタイル名 行頭の位置 行頭に指定する画像`
+
+| スタイル名 | 意味 |
+| :-- | :-- |
+| none | なし |
+| disc | ● |
+| circle | ◯ |
+| square | ◾ |
+| lower-roman | 小文字のローマ字 |
+| upper-roman | 大文字のローマ字 |
+| lower-greek | 小文字のギリシャ文字 |
+| decimal | 算用数字 |
+| decimal-leading-zero | 先頭に0をつけた算用数字 |
+| lower-latin, lower-alpha | 小文字のアルファベット |
+| upper-latin, upper-alpha | 大文字のアルファベット |
+| cjk-ideographic | 漢数字 |
+
+| 行頭の位置 | 意味 |
+| :-- | :-- |
+| inside | 行頭の数字部分を領域の内側に入れる |
+| outside | 行頭の数字部分を領域の内側に入れない |
+
++ 行頭に指定する画像には画像のパスを指定
+
