@@ -94,6 +94,54 @@ SNSでWebページがシェアされた際に, 画像とタイトルを表示さ
 | og:site_name | サイト名 |
 | og:image | サムネイル画像 |
 
+### 現実的なHTMLテンプレート
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <!-- 文字セット -->
+  <meta charset="UTF-8">
+
+  <!-- レイアウト -->
+  <meta name="viewport" content="width=device-width">
+
+  <!-- Webページの説明 -->
+  <meta name="description" content="Webページの説明">
+  <meta name="keywords" content="会員,登録">
+
+  <!-- OGP設定 -->
+  <meta property="og:local" content="ja_JP" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="H20 space - HTML初心者の勉強ページ" />
+  <meta property="og:description" content="技術者がWeb技術であるHTMLを学んでいます." />
+  <meta property="og:url" content="http://localhost:80/index" />
+  <meta property="og:site_name" content="H20 space" />
+  <meta property="og:image" content="http:/localhost:80/image/test_ogp.png" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+  <!-- jQuery JS -->
+  <script src="https://code.jquery.com/jquery-3.7.0.js"></script>
+
+  <!-- local JS -->
+  <script src="your/path/to/**.js"></script>
+
+  <!-- Title -->
+  <title>タイトル</title>
+
+  <!-- Icon -->
+  <link href="your/path/to/icon.png" rel="icon" type="image/png">
+
+
+</head>
+<body>
+
+</body>
+</html>
+```
+
 ## レイアウトを調整するタグ
 | Name | Content |
 | :-- | :-- |
