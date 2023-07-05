@@ -55,4 +55,16 @@
 | lg | 1200px以上 (1200px ~) |
 + `col-sm-6`は, 画面幅が768pxまでは6列にする指定で, 768px未満になった場合, 12列に戻る
 
-
+#### 複数のブレイクポイントを与える
+```
+<header>
+<div class="row">
+  <div class="col-md-8 col-sm-4 col-xs-6">
+    <h1>ご利用アンケート</h1>
+  </div>
+  <div class="col-md-4 col-sm-8 col-xs-6 align-right">
+    <a href="/">HOMEへ戻る</a>
+  </div>
+</div>
+</header>
+```
