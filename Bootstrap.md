@@ -10,6 +10,8 @@
 + CDN(Contents Delivery Network) 専用の配信サーバを用意することで, CSSやJavaScriptなどをダウンロードさせることなく利用できる仕組み.
 
 ### 画面を中央に集める `Containers`
++ 幅を狭めて中央に寄せる効果がある.
++ http://getbootstrap.com/css/#overview-container
 ```
 ...
 <div class="container">
