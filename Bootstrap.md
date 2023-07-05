@@ -20,3 +20,15 @@
 </div>
 ```
 
+### グリッドシステム
++ 画面を12個のColumn(列要素)に分割して, 利用したい幅の割合に応じてColumnを分け合う.
+```
+<div class="row">
+  <div class="col-XX-X">
+    ...
+  </div>
+  <div class="col-XX-X">
+    ...
+  </div>
+</div>
+```
