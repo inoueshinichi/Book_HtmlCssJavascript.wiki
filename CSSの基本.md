@@ -335,3 +335,39 @@ dev {
 | :visited | 既に訪れたリンク先要素 |
 + 古いブラウザーは対応できないものがある
 
+## 要素を透明にする `opacity`
++ 不透明度を調整
++ 0: 完全透明 ~ 1: 不透明
++ `opacity: 0.5;`
+
+## CSSアニメーションをつける
++ 疑似クラスのないセレクターに指定する
++ 変化が終了する前の状態のセレクターに指定する
+
+### 4つのプロパティ
+| トランジション | 説明 |
+| :-- | :-- |
+| transition-property | 対象となるCSSプロパティを指定する. 対象を絞らない場合`all`を指定する |
+| transition-duration | トランジションにかける時間を指定する. *s, *ms, など |
+| transition-timing-function | トランジションの処理を指定する. デフォルト`ease`. 後述. |
+| transition-delay | トランジションの開始を指定時間だけ遅らせる. *s |
+
+#### transition-timing-function
+| function | 説明 |
+| :-- | :-- |
+| ease | デフォルト. 開始と終了を滑らかにする |
+| linear | 常に行っての速度にする |
+| ease-in | 開始時だけ滑らかにする |
+| ease-out | 終了時だけ滑らかにする |
+| ease-in-out | ease-inとease-outを同時におこなう(easeより若干遅くなる) |
+| cubic-bezier(x1,y1,x2,y2) | 3次ベジェ曲線を指定できる |
+
+#### transitionのショートハンド
+```
+.description img {
+  float: left;
+  margin: 0 10px 10px 0;
+  transition: opacity 1s ease 0s;
+}
+```
+
