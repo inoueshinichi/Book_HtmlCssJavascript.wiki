@@ -8,10 +8,10 @@
 + 前後の行に空白が生まれて文章が読みやすくなる
 
 ## 入力フォームを表す`<input>`
-+ `<input type="入力タイプ" name="フォーム名">`
++ `<input type="入力タイプ" name="フォーム名" placeholder="プレースホルダー">`
 
 ```
-<input type="email" name="mymail">
+<input type="email" name="mymail" placeholder="placeholder">
 ```
 + 閉じタグがない
 
