@@ -4,8 +4,19 @@
 ### 参考
 + Bootstrap https://getbootstrap.jp/docs/5.0/getting-started/introduction/
 
-
 ## Bootstrap
 + Twitter社が開発したCSSフレームワーク(デファクトスタンダード)
 + 自作CSSよりも先に読み込ませること
++ CDN(Contents Delivery Network) 専用の配信サーバを用意することで, CSSやJavaScriptなどをダウンロードさせることなく利用できる仕組み.
+
+### 画面を中央に集める `Containers`
+```
+...
+<div class="container">
+  <header>
+    <h1>ご利用アンケート</h1>
+  </header>
+</div>
+...
+```
 
