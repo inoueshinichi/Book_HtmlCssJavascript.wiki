@@ -102,7 +102,7 @@ SNSでWebページがシェアされた際に, 画像とタイトルを表示さ
 ## 現実的なHTMLテンプレート
 ```
 <!DOCTYPE html>
-<html>
+<html lang="ja">
 <head>
   <!-- 文字セット -->
   <meta charset="UTF-8">
