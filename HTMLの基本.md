@@ -258,6 +258,17 @@ img {
 | - | `&#8481;` | `Tel` |
 
 
+## フォームを作成する `<form>`
++ フォームの内容を送信するためには, 親要素として`<form>`要素が必要.
++ `<form action="送信先" method="get" or "post">
++ action属性には, 入力したフォームの送信先を設定する. フォームの送信先は受信した内容を処理するプログラムが必要.
 
+### method属性の値
++ get : URLの一部に入力した内容を足して送信する方法. URLの末尾に`?`を付与して続けて送信内容を付け足す. 送信内容・・・URLパラメータ
+
+Yahoo!JAPANで「HTML」を検索したときのURL  
+```
+https://search.yahoo.co.jp/search?p=html&search.x=1&fr=top_ga1_sa&tid=top_ga1_sa&ei=UTF-8&aq=0&oq=html&afs=
+```
 
 
