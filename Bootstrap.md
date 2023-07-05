@@ -72,3 +72,13 @@
 + smまでは4:8の分割
 + xsまでは6:6の分割
 
+## Bootstrapによるフォームスタイルの調整
++ class="form-group"
++ class="form-control"
+
+```
+<dev class="form-group">
+  <label for="name">お名前</label>
+  <input type="text" id="name" name="name" class="form-control">
+</dev>
+```
