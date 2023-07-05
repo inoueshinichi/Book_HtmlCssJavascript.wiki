@@ -1,11 +1,13 @@
 # How to HTML
 
 ## 段落を表す`<p>`
+
 ```
 <p>段落</p>
 ```
 + paragraph
 + 前後の行に空白が生まれて文章が読みやすくなる
++ インライン要素(改行なし)
 
 ## 入力フォームを表す`<input>`
 + `<input type="入力タイプ" name="フォーム名" placeholder="プレースホルダー">`
@@ -13,7 +15,7 @@
 ```
 <input type="email" name="mymail" placeholder="placeholder">
 ```
-+ 閉じタグがない
++ 空要素(閉じタグがない)
 
 ### type属性
 | タイプ | 説明 |
@@ -65,6 +67,25 @@
 | submit | 送信ボタン. フォームが送信される. |
 | reset | リセットボタン. フォームに入力した内容をクリアする. |
 | button | JavaScriptと組合せて使用する. |
+
+## ドロップダウンリスト`<select>`と`<option>`
+```
+<select name="パーツ名">
+  <option value="値">表示ラベル</option>
+  ...
+</select>
+```
+
+例<br>
+```
+<select id="self_id" name="self_name">
+  <option value="">選択してください</option>
+  <option value="会社員">会社員</option>
+  <option value="学生">学生</option>
+  <option value="その他">その他</option>
+</select>
+```
+
 
 ## HTMLの決まり文句
 ```
