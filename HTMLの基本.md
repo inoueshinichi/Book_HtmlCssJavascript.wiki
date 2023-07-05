@@ -199,6 +199,15 @@ SNSでWebページがシェアされた際に, 画像とタイトルを表示さ
 ## 画像を挿入する `<img>`
 `<img src="画像ファイルの場所" alt="代替要素" width="画像の幅" height="画像の高さ">`
 
+### 画像を中央に表示する
+style.css  
+```
+img {
+  display: block;
+  margin: 0 auto;
+}
+```
+
 ## リストを作る `<ol>,<li>`
 + ol : Ordered List
 + li : List Item
