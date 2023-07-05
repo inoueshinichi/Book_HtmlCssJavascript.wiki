@@ -88,6 +88,18 @@
 + `size属性`を追加するとリストボックスになって一覧を一括で見せることができる. しかし, 使わない.
 + `multiple属性`を追加すると複数選択可能になる
 
+## チェックボックス
++ `<input type="checkbox" name="パーツ名" value="送信する値">`
+```
+<div class="checkbox">
+  <label><input type="checkbox" name="q1" value="html">HTML</label>
+  <label><input type="checkbox" name="q1" value="css">CSS</label>
+  <label><input type="checkbox" name="q1" value="javascript">JavaScript</label>
+</div>
+```
++ 必ずラベル`<label></label>`で挟む
+
+
 ## HTMLの決まり文句
 ```
 <!DOCTYPE html>
