@@ -363,6 +363,7 @@ dev {
 | cubic-bezier(x1,y1,x2,y2) | 3次ベジェ曲線を指定できる |
 
 #### transitionのショートハンド
++ transition: property, duration, timing-function, delay;
 ```
 .description img {
   float: left;
