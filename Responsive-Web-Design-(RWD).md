@@ -80,3 +80,12 @@ div p {
   }
 }
 ```
+
+## リキッドレイアウト
+style.css  
+```
+.container {
+  /* width: 800px; */
+  max-width: 800px; /* 最大800pxまで, 800px未満は, その幅で可変になる */
+}
+```
