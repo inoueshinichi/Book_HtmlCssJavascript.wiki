@@ -28,6 +28,7 @@
 | date | 日付 (datetime, datetime-local, month, time, week) |
 | search | 検索キーワード |
 + 各端末(PC/モバイル)によって入力時の画面挙動が変わるので注意.
++ 入力タイプに対応できないブラウザは`text`とみなされる.
 
 
 ## 空要素
