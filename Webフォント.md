@@ -1,7 +1,10 @@
 # インターネット上からフォントデータを利用する方法
 
 ### 参考
-+ Google Fonts https://fonts.google.com/
++ GoogleFonts https://fonts.google.com/
++ GoogleFonts+日本語早期アクセス https://googlefonts.github.io/japanese/
++ TypeSquare http://www.morisawa.co.jp/products/fonts/typesquare
++ FONTPLUS https://webfont.fontplus.jp/
 
 style.css
 ```
@@ -17,6 +20,6 @@ header h1 {
 ## フォントの種類
 
 ### 大別
-+ 英数字・・・`serif`, `san-serif`
++ 英数字・・・`serif`, `sans-serif`
 + 日本語・・・`ゴシック体`, `明朝体`
 
