@@ -41,3 +41,8 @@
 + class="col-md-8" : 左側8列を使用
 + class="col-md-4" : 右側4列を使用
 
+#### オフセットした分割幅 `col-md-offset-X`
++ class="col-md-8 col-md-offset-2" : 左から2列の余白(オフセット), 中央に8列分の幅, 右は余り(12-2-8=2列)
+
+
+
