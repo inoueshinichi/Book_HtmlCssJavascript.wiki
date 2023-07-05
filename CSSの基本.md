@@ -1,3 +1,7 @@
+# CSS対応状況
++ Can I use... Support tables for HTML5, CSS3, etc
++ http://caniuse.com/#search=transition
+
 # スタイルシート
 + Webブラウザにフォントの見た目等UIに関する表現の指示を行うタグ
 + `<h1 style="font-size: 24pt;">入会申し込み</h1>'の`style`
