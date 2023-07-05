@@ -110,6 +110,27 @@
 </div>
 ```
 
+## フォームパーツのデフォルト値
+### テキストフィールド
++ value属性で初期値を設定する
++ `<input type="text" name="sample" value="初期値">`
+
+### ドロップダウンリスト(リストボックス)
++ selected属性で初期の選択をする
+```
+<select name="sample">
+  <option value="">選択してください</option>
+  <option value="1" selected>1つめ</option>
+  <option value="2">2つめ</option>
+</select>
+
+### ラジオボタン・チェックボックス
++ checked属性で初期値を設定
++ `<input type="checkbox" name="sample" value="" checked>`
+
+### テキストエリア
++ タグの内容がデフォルトになる
++ `<textarea name="sample">初期値</textarea>
 
 ## HTMLの決まり文句
 ```
