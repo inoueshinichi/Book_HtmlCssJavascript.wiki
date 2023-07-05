@@ -13,12 +13,10 @@
 + 幅を狭めて中央に寄せる効果がある.
 + http://getbootstrap.com/css/#overview-container
 ```
-...
 <div class="container">
   <header>
     <h1>ご利用アンケート</h1>
   </header>
 </div>
-...
 ```
 
