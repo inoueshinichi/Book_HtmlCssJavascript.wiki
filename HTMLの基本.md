@@ -99,6 +99,17 @@
 ```
 + 必ずラベル`<label></label>`で挟む
 
+## ラジオボタン
++ `<input type="radio" name="パーツ名" value="送信値">
+```
+<div>
+  <label><input type="radio" name="q2" id="q2_1" value="1">理解できなかった</label>
+  <label><input type="radio" name="q2" id="q2_2" value="2">だいたい理解できた</label>
+  <label><input type="radio" name="q2" id="q2_3" value="3">理解できた</label>
+  <label><input type="radio" name="q2" id="q2_4" value="" checked>回答しない</label>
+</div>
+```
+
 
 ## HTMLの決まり文句
 ```
