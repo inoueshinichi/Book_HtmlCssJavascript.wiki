@@ -28,5 +28,14 @@ $('#img_unit').css('margin-top'); // 取得
 $('#img_unit').html('ここに,画像リストが表示されます').css('margin-top', '100px');
 ```
 
+## Ajax通信を行う `getJSON()`
+```
+$.getJSON('http://your.url:port/path/to', function(data) {
+  alert('データを受信しました');
+}
+```
+
+
+
 
 
