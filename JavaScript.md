@@ -4,7 +4,9 @@
 + 埋め込み型 : htmlの中で`<script></script>`で埋め込む
 + 外部参照型 : htmlの`<head></head>`要素の中で`<script src="your/path/to/**.js"></script>`
 
-## document
+### JavaScriptの要素
+
+#### document
 + JavaScriptが埋め込まれているhtmlファイル文書を示す
 ```
 <script>
@@ -13,7 +15,7 @@
 </script>
 ```
 
-## Data
+#### Data
 ```
 new Date(); // 今現在
 new Date(年,月,日,時,分,秒); // 任意
@@ -41,3 +43,22 @@ new Date(日付文字列); // `December 17, 1995 03:24:00`など
 </script>
 ``` 
 + document.write()以外を使用する場合, `<head></head>`内部, または`<body></body>`の最後に記述する
+
+## イベントを定義する `addEventListner`
++ 要素.addEventListener(イベントの種類, 処理);
+
+イベント(主要)<br>
+| イベント | 説明 |
+| :-- | :-- |
+| keydown | キーボードが押された |
+| keypress | キーボードが押し続けられている |
+| keyup | キーボードが押された状態から放された |
+| mouseenter | マウスカーソルが要素に触れた |
+| mousehover | マウスカーソルが要素に触れ続けている |
+| mousemove | マウスカーソルが動いた |
+| mousedown | マウスボタンをクリックした |
+| mouseup | マウスボタンを放した |
+| click | クリック |
+| dblclick | ダブルクリック |
+
+
