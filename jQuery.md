@@ -34,6 +34,8 @@ $.getJSON('http://your.url:port/path/to', function(data) {
   alert('データを受信しました');
 }
 ```
++ `$.getJSON(ファイルパス, 送信データ, コールバック);`
++ `$.getJSON(ファイルパス, コールバック);'
 
 
 
