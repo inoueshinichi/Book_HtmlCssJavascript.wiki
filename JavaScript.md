@@ -71,6 +71,7 @@ var add = function(x) {
 
 setInterval(function() { add(5); }, 100); // 666666...
 setInterval("add(5)", 100); // 666666...
+```
 
 ## 指定時刻後に1度だけ処理を実行する `setTimeout`
 + setTimeout(処理, 経過時間(ms));
