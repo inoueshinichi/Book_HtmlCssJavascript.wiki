@@ -126,5 +126,13 @@ var index = pref.indexOf('北海道');
 var prefCopy = pref.slice(); // 配列のコピー
 ```
 
+## ファイルを読み込む XMLHttpRequest
++ XMLと付いているが, XML以外の様々なデータファイルを扱える.
+```
+var ajax = new XMLHttpRequest();
+ajax.open('GET', "your/path/to/images.json");
+ajax.responseType = 'json';
+ajax.send(null);
+```
 
 
