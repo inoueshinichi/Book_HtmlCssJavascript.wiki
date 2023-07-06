@@ -110,12 +110,19 @@
 </div>
 ```
 
-## フォームパーツのデフォルト値
-### テキストフィールド
+## テキストエリア
++ `<textarea name="パーツ名" cols="幅" rows="行数">初期値</textarea>`
+```
+<label for="message">ご意見</label>
+<textarea name="message" id="message" rows="10"></textarea>
+```
+
+### フォームパーツのデフォルト値
+#### テキストフィールド
 + value属性で初期値を設定する
 + `<input type="text" name="sample" value="初期値">`
 
-### ドロップダウンリスト(リストボックス)
+#### ドロップダウンリスト(リストボックス)
 + selected属性で初期の選択をする
 ```
 <select name="sample">
@@ -124,11 +131,11 @@
   <option value="2">2つめ</option>
 </select>
 
-### ラジオボタン・チェックボックス
+#### ラジオボタン・チェックボックス
 + checked属性で初期値を設定
 + `<input type="checkbox" name="sample" value="" checked>`
 
-### テキストエリア
+#### テキストエリア
 + タグの内容がデフォルトになる
 + `<textarea name="sample">初期値</textarea>
 
