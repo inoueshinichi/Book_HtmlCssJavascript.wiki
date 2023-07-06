@@ -376,3 +376,10 @@ https://search.yahoo.co.jp/search?p=html&search.x=1&fr=top_ga1_sa&tid=top_ga1_sa
 + URLを変化させることなくフォームを送信する
 + 個人情報やパスワード, 大量のメッセージを送信する場合に使用する.
 
+## スクリプトの埋め込み
++ `<script type="スクリプトのタイプ" language="スクリプト名"></script>`
++ typeとlanguageは省略可能
++ JavaScriptの場合(デフォルト) `<script type="text/javascript" language="javascript">`
+
+
+
