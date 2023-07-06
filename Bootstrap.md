@@ -82,3 +82,6 @@
   <input type="text" id="name" name="name" class="form-control">
 </dev>
 ```
+
+## ボタンスタイル
+![ボタンスタイル](https://github.com/inoueshinichi/Book_HtmlCssJavascript/blob/main/resources/images/bootstrap_button_style.png)
