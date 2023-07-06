@@ -31,3 +31,4 @@ new Date(日付文字列); // `December 17, 1995 03:24:00`など
   document.getElementById('timer').innerHTML = '00:01:00';
 </script>
 ``` 
++ document.write()以外を使用する場合, `<head></head>`内部, または`<body></body>`の最後に記述する
