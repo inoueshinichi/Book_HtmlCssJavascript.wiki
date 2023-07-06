@@ -60,6 +60,7 @@
 
 ## ボタンを設置する`<button`>
 + 書式`<button type="ボタンタイプ">ラベル</button>`
++ リセットボタン `<button type="reset" value="リセット">`
 
 ### `<button>`のtype属性
 | Name | Content |
