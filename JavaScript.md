@@ -71,6 +71,14 @@ document.getElementById('start_stop').addEventListener('click', function() {
 ``` 
 + document.write()以外を使用する場合, `<head></head>`内部, または`<body></body>`の最後に記述する
 
+### 新しい要素を作る `createElement`
+```
+var img;
+img = document.createElement('img');
+img.setAttribute('src', images[0].path); // 属性をつける
+document.getElementById('img_unit').appendChild(img); // 子要素として追加
+```
+
 ## イベントを定義する `addEventListner`
 + 要素.addEventListener(イベントの種類, 処理);
 
