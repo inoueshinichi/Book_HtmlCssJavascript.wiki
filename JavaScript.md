@@ -135,4 +135,14 @@ ajax.responseType = 'json';
 ajax.send(null);
 ```
 
+### 受け取るデータを指定 responseType
+| プロパティ値 | データ型 |
+| :-- | :-- |
+| text | DOMString |
+| arraybuffer | arraybuffer |
+| blob | blob |
+| document | Document |
+| json | JSON |
+
+
 
