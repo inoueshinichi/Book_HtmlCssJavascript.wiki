@@ -144,5 +144,32 @@ ajax.send(null);
 | document | Document |
 | json | JSON |
 
+### データを受信する `onreadystatechange`イベント
++ 非同期通信なので受信時用のハンドラを設定する
 
+```
+ajax.onreadystatechange = function() {
+  if (ajax.readyState == XMLHttpRequest.DONE && ajax.status == 200) {
+    for (var i=0; i<this.response.length; i++) {
+      var data = this.response[i];
+
+      var img = document.createElement('img');
+      img.setAttribute('src', data.path);
+      img.setAttribute('width', data.width);
+      img.setAttribute('height', data.height);
+      
+      var caption = document.createElement('div');
+      caption.className = 'inner';
+      caption.innerHTML = '<p>' + data.memo + '<span>' + data.date + '</span></p>';
+
+      var div = document.createElement('div');
+      div.className = 'photo';
+      div.appendChild(img);
+      div.appendChild(caption);
+
+      document.getElementById('img_unit').appendChild(div);
+    }
+   }
+  };
+```
 
