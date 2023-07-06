@@ -12,3 +12,10 @@
   document.write("Hello world!");
 </script>
 ```
+
+## Data
+```
+new Date(); // 今現在
+new Date(年,月,日,時,分,秒); // 任意
+new Date(日付文字列); // `December 17, 1995 03:24:00`など
+```
