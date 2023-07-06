@@ -85,3 +85,21 @@
 
 ## ボタンスタイル
 ![ボタンスタイル](https://github.com/inoueshinichi/Book_HtmlCssJavascript/blob/main/resources/images/bootstrap_button_style.png)
+
+スタイル<br>
+| クラス | 表示 |
+| :-- | :-- |
+| btn-default | 白 |
+| btn-primary | 青 |
+| btn-success | 緑 |
+| btn-info | 水色 |
+| btn-warning | オレンジ |
+| btn-danger | 赤 |
+| btn-link | テキストリンクの見た目 |
+
+サイズ<br>
+| クラス | 表示 |
+| :-- | :-- |
+| btn-lg | 大きいボタン |
+| btn-sm | 小さいボタン |
+
