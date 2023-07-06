@@ -88,8 +88,9 @@ document.getElementById('start_stop').addEventListener('click', function() {
 | click | クリック |
 | dblclick | ダブルクリック |
 
-## 定期的に処理を実行する `setInterval`
+## 定期的に処理を実行する `setInterval` `clearInterval`
 + タイマーID = \[window\.]setInterval(処理, 間隔(ms));
++ \[window\.]clearInterval(タイマーID);
 ```
 var add = function(x) {
   var sum = x + 1;
