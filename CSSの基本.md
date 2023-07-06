@@ -246,7 +246,7 @@ dev {
 4. 属性セレクター
 5. 疑似クラスセレクター
 6. idセレクター
-7. style属性によるインライン指定
+7. style属性によるインライン指定 e.g `<h1 style="font-size: 24; margin: 50px">入会申し込み</h1>`
 8. !important
 
 ## 優先順位による変更を無視する `!important`
