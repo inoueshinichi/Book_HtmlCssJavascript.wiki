@@ -100,7 +100,7 @@
 + 必ずラベル`<label></label>`で挟む
 
 ## ラジオボタン
-+ `<input type="radio" name="パーツ名" value="送信値">
++ `<input type="radio" name="パーツ名" value="送信値">`
 ```
 <div>
   <label><input type="radio" name="q2" id="q2_1" value="1">理解できなかった</label>
@@ -110,7 +110,7 @@
 </div>
 ```
 
-## テキストエリア
+## テキストエリア `<textarea>`
 + `<textarea name="パーツ名" cols="幅" rows="行数">初期値</textarea>`
 ```
 <label for="message">ご意見</label>
