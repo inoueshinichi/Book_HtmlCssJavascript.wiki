@@ -146,7 +146,8 @@ ajax.send(null);
 
 ### データを受信する `onreadystatechange`イベント
 + 非同期通信なので受信時用のハンドラを設定する
-
++ XMLHttpRequestオブジェクトが通信している間に, 状況が変化したときに何度も呼び出されるイベント
++ readyStateプロパティから状況を確認する
 ```
 ajax.onreadystatechange = function() {
   if (ajax.readyState == XMLHttpRequest.DONE && ajax.status == 200) {
@@ -172,4 +173,26 @@ ajax.onreadystatechange = function() {
    }
   };
 ```
+
+#### readyStateプロパティ
+| readyStateプロパティ | 定数 | 意味 |
+| :-- | :-- | :-- |
+| 0 | UNSENT | インスタンスができたが, openメソッドはまだ利用されていない |
+| 1 | OPENED | openメソッドを利用した |
+| 2 | HEADERS_RECIEVED | sendメソッドが利用され, HTTPのヘッダー部分が受信できた |
+| 3 | LOADING | データを受信中である |
+| 4 | DONE | 通信が終了して, すべてのデータが受信できた |
+
+#### 受信内容を示す`response`プロパティ
++ 受信した内容は, XMLHttpRequestオブジェクトの`response`プロパティで参照できる
+
+##### HTTPステータス(簡易)
+| HTTPステータス | 意味 |
+| :-- | :-- |
+| 200 | 正常終了 |
+| 301 | Webページが移動した(リダイレクト) |
+| 401 | 認証が必要(クライアント側) |
+| 404 | ファイルが見つからなかった |
+| 500 | サーバー内部エラー |
+
 
