@@ -248,6 +248,18 @@ dev {
 6. idセレクター
 7. style属性によるインライン指定
 
+## 優先順位による変更を無視する `!important`
++ 優先順位が最高位になる
+
+```
+@media screen and (max-width: 992px) {
+  .radio-inline {
+    display: block;
+    margin: 0 !important;
+  }
+}
+```
+
 ## 要素を回り込ませる `float`
 + left
 + right
