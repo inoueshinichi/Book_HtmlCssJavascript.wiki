@@ -19,3 +19,15 @@ new Date(); // 今現在
 new Date(年,月,日,時,分,秒); // 任意
 new Date(日付文字列); // `December 17, 1995 03:24:00`など
 ```
+
+## DOM操作
++ DOM (Document Object Model)
++ HTML要素をプログラムの対象(オブジェクト)として扱うためのAPI
+
+### document.getElementById
++ id属性でオブジェクトを取得できる
+```
+<script>
+  document.getElementById('timer').innerHTML = '00:01:00';
+</script>
+``` 
