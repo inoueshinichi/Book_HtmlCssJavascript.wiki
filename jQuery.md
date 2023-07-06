@@ -23,5 +23,10 @@ $('#img_unit').css('margin-top', '100px'); // 設定(変更)
 $('#img_unit').css('margin-top'); // 取得
 ```
 
+## 同じHTML要素に対する操作はメソッドチェーンでメソッドを連結できる
+```
+$('#img_unit').html('ここに,画像リストが表示されます').css('margin-top', '100px');
+```
+
 
 
