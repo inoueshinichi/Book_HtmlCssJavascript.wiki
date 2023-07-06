@@ -19,5 +19,9 @@ alert($('#img_unit').html()); // 取得
 
 ## CSSの内容を設定する
 ```
-$('#img_unit').css('margin-top', '100px');
+$('#img_unit').css('margin-top', '100px'); // 設定(変更)
+$('#img_unit').css('margin-top'); // 取得
 ```
+
+
+
