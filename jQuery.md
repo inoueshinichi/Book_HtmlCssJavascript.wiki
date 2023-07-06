@@ -1,5 +1,8 @@
 # jQuery
 
+## URL
++ https://jquery.com
+
 ## メリット
 + 記述か簡潔
 
