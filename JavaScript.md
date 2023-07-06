@@ -61,4 +61,19 @@ new Date(日付文字列); // `December 17, 1995 03:24:00`など
 | click | クリック |
 | dblclick | ダブルクリック |
 
+## 定期的に処理を実行する `setInterval`
++ タイマーID = \[window\.]setInterval(処理, 間隔(ms));
+```
+var add = function(x) {
+  var sum = x + 1;
+  document.write(sum);
+}
+
+setInterval(function() { add(5); }, 100); // 666666...
+setInterval("add(5)", 100); // 666666...
+
+## 指定時刻後に1度だけ処理を実行する `setTimeout`
++ setTimeout(処理, 経過時間(ms));
+
+
 
