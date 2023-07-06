@@ -22,6 +22,33 @@ new Date(年,月,日,時,分,秒); // 任意
 new Date(日付文字列); // `December 17, 1995 03:24:00`など
 ```
 
+## 要素のclass属性を変更する
+```
+var timer_id;
+document.getElementById('start_stop').addEventListener('click', function() {
+
+  if (this.innerHTML == 'START') {
+    start = new Date();
+    
+    // タイマー開始
+    timer_id = setInterval(goTimer, 10);
+    
+    // STOPボタンにする
+    this.innerHTML = 'STOP'; // html要素を書き換える
+    this.classList.remove('btn-primary'); // class属性を消す
+    this.classList.add('btn-danger'); // class属性を追加
+  } else {
+    // STARTボタンにする
+    this.innerHTML = 'START';
+    this.classList.remove('btn-danger');
+    this.classList.add('btn-primary');
+
+    // タイマーを止める
+    clearInterval(timer_id);
+ }
+}
+```
+
 ## DOM操作
 + DOM (Document Object Model)
 + HTML要素をプログラムの対象(オブジェクト)として扱うためのAPI
