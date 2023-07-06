@@ -24,7 +24,16 @@ new Date(日付文字列); // `December 17, 1995 03:24:00`など
 + DOM (Document Object Model)
 + HTML要素をプログラムの対象(オブジェクト)として扱うためのAPI
 
-### document.getElementById
+### HTML要素オブジェクトの取得方法
+
+| メソッド | 説明 |
+| :-- | :-- |
+| getElementById | id属性を使ってオブジェクトを取得する(idは一意) 主要 |
+| getElementsByClass | class属性を使ってオブジェクトを取得する. class属性は複数あるので, オブジェクトのリストを取得する |
+| getElementsByName | name属性を使ってオブジェクトを取得する. getElementsByClassと同じ使用方法. フォームで使用することが多い. |
+| getElementsByTagName | タグ名を使って取得する |
+
+#### document.getElementById
 + id属性でオブジェクトを取得できる
 ```
 <script>
