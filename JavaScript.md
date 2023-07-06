@@ -112,6 +112,10 @@ pref.push('宮城'); // 末尾に追加
 pref.pop(); // 末尾から取り出して削除
 pref.shift(); // 先頭を削除
 pref.unshift('北海道'); // 先頭に追加
+pref.splice(1,2); // インデックス1から2個を削除 ('青森','岩手')
+var len = pref.length(); 
+var index = pref.indexOf('北海道');
+var prefCopy = pref.slice(); // 配列のコピー
 ```
 
 
