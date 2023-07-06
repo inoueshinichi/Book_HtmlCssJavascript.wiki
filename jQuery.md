@@ -40,11 +40,17 @@ $.getJSON('http://your.url:port/path/to', function(data) {
 ## 新しい要素を作る `$(要素)`
 + `$('<div class="photo"></div>')` : DOMの`document.createElement()`に相当
 
-## 子要素を追加する `append()`
+## 親要素に子要素を追加する `append()`
 + DOMの`dom_obj.appendChild()`に相当
 ```
 $('親要素').append('子要素').append('子要素');
 ```
+
+## 子要素を親要素に追加する `appendTo()`
+```
+$('子要素').appendTo('親要素');
+```
+
 
 
 
