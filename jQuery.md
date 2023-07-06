@@ -37,6 +37,15 @@ $.getJSON('http://your.url:port/path/to', function(data) {
 + `$.getJSON(ファイルパス, 送信データ, コールバック);`
 + `$.getJSON(ファイルパス, コールバック);'
 
+## 新しい要素を作る `$(要素)`
++ `$('<div class="photo"></div>')` : DOMの`document.createElement()`に相当
+
+## 子要素を追加する `append()`
++ DOMの`dom_obj.appendChild()`に相当
+```
+$('親要素').append('子要素').append('子要素');
+```
+
 
 
 
