@@ -6,8 +6,6 @@
 
 ## document
 + JavaScriptが埋め込まれているhtmlファイル文書を示す
-
-html<br>
 ```
 <script>
   // 文字列
