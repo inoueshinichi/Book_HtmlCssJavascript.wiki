@@ -7,6 +7,13 @@
 + `<h1 style="font-size: 24pt;">入会申し込み</h1>'の`style`
 + HTMLのすべてのタグに付加できるglobal属性.
 
+## CSS (Cascading Style Sheets)
++ スタイルシート = CSS
+
+### CSSの書式
++ `プロパティ: 値;`
++ `<h1 style="font-size: 24px; margin: 50px">入会申し込み</h1>` 上下左右に50pxの余白を作る.
+
 ## グローバル属性
 ### 主要
 | Property | Contents |
@@ -31,16 +38,7 @@
 | spellcheck | スペルチェックを行うかを指定する |
 | translate | 多言語に翻訳されるときに翻訳対象にするかを指定する |
 
-
-## CSS (Cascading Style Sheets)
-+ スタイルシート = CSS
-
-### CSSの書式
-+ `プロパティ: 値;`
-+ `<h1 style="font-size: 24px; margin: 50px">入会申し込み</h1>` 上下左右に50pxの余白を作る.
-
 ### CSSで使用できる単位
-
 絶対単位  
 | Unit | Content |
 | :-- | :-- |
@@ -62,7 +60,6 @@
 | vmax | ビューポートの高さまたは幅で大きい方の1/100 |
 
 ## レイアウトに関するプロパティ
-
 ### border属性
 枠線を決める  
 + `border: 枠線の幅 枠線の種類 枠線の色;`
