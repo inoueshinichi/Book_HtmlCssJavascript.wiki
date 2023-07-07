@@ -73,6 +73,12 @@ $(document).ready(functon() {
 ```
 $(セレクタ).on('イベント名', function() {
  // イベントで処理する内容
+ $(this); // 複数セレクタを取得した場合, いずれかの要素のjQueryオブジェクト
+ 
+ // e.g
+ if ($(this).className == 'my_specific') {
+   // 特定の要素に対するイベント処理
+ }
 });
 ```
 
