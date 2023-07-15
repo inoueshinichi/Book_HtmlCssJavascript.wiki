@@ -55,12 +55,22 @@ document.getElementById('start_stop').addEventListener('click', function() {
 
 ### HTML要素オブジェクトの取得方法
 
-| メソッド | 説明 |
-| :-- | :-- |
-| getElementById | id属性を使ってオブジェクトを取得する(idは一意) 主要 |
-| getElementsByClass | class属性を使ってオブジェクトを取得する. class属性は複数あるので, オブジェクトのリストを取得する |
-| getElementsByName | name属性を使ってオブジェクトを取得する. getElementsByClassと同じ使用方法. フォームで使用することが多い. |
-| getElementsByTagName | タグ名を使って取得する |
+| メソッド | 説明 | 型 |
+| :-- | :-- | :-- |
+| getElementById | id属性を使ってオブジェクトを取得する(idは一意) 主要 | Element |
+| getElementsByClassName | class属性を使ってオブジェクトを取得する. class属性は複数あるので, オブジェクトのリストを取得する | HTMLCollection |
+| getElementsByName | name属性を使ってオブジェクトを取得する. getElementsByClassと同じ使用方法. フォームで使用することが多い. | NodeList |
+| getElementsByTagName | タグ名を使って取得する | HTMLCollection |
+| querySelector | セレクターを使って取得する | Element |
+| querySelectorAll | セレクターを使って取得する(複数) | NodeList |
+
++ HTMLCollectionとNodeListは`forEach`を持っていないので, 下記でループを回す
+```
+const elements = document.getElementsByTagName('div')
+Array.prototype.forEach.call(elements, element => {
+  console.log(element)
+})
+```
 
 #### document.getElementById
 + id属性でオブジェクトを取得できる
