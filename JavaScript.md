@@ -64,6 +64,16 @@ document.getElementById('start_stop').addEventListener('click', function() {
 | querySelector | セレクターを使って取得する | Element |
 | querySelectorAll | セレクターを使って取得する(複数) | NodeList |
 
+#### document.getElementById
++ id属性でオブジェクトを取得できる
+```
+<script>
+  document.getElementById('timer').innerHTML = '00:01:00';
+</script>
+``` 
++ document.write()以外を使用する場合, `<head></head>`内部,`<body></body>`の最後,または`<script></script>`に記述する
+
+#### Array.prototype.forEach.callでループを回す
 + HTMLCollectionとNodeListは`forEach`を持っていないので, 下記でループを回す
 ```
 const elements = document.getElementsByTagName('div')
@@ -72,14 +82,7 @@ Array.prototype.forEach.call(elements, element => {
 })
 ```
 
-#### document.getElementById
-+ id属性でオブジェクトを取得できる
-```
-<script>
-  document.getElementById('timer').innerHTML = '00:01:00';
-</script>
-``` 
-+ document.write()以外を使用する場合, `<head></head>`内部, または`<body></body>`の最後に記述する
+
 
 ### 新しい要素を作る `createElement`
 ```
