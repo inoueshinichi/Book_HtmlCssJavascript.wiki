@@ -95,6 +95,7 @@ document.getElementById('img_unit').appendChild(img); // 子要素として追�
 | mouseup | マウスボタンを放した |
 | click | クリック |
 | dblclick | ダブルクリック |
+| change | 変更発生した |
 
 ## 定期的に処理を実行する `setInterval` `clearInterval`
 + タイマーID = \[window\.]setInterval(処理, 間隔(ms));
