@@ -82,15 +82,40 @@ Array.prototype.forEach.call(elements, element => {
 })
 ```
 
+### 要素の作成・追加・削除
+| メソッド | 説明 |
+| :-- | :-- |
+| document.createElement(name) | 指定タグで要素を作成 |
+| node.insertBefore(newElement, referenceElement) | referenceElementの前にnewElementを追加 |
+| node.appendChild(newElement) | 最後の子要素として追加 |
+| node.removeChild(child) | 子要素を削除 |
 
-
-### 新しい要素を作る `createElement`
+#### 新しい要素を作る `createElement`
 ```
 var img;
 img = document.createElement('img');
 img.setAttribute('src', images[0].path); // 属性をつける
 document.getElementById('img_unit').appendChild(img); // 子要素として追加
 ```
+
+### あるノードを基点に別ノードを取得する方法
+| プロパティ | 説明 | 型 |
+| :-- | :-- | :-- |
+| element.parentNode | 親要素 | Element |
+| element.firstElementChild | 最初の子要素 | Element |
+| element.lastElementChild | 最後の子要素 | Element |
+| element.children | すべての子要素 | NodeList |
+| element.previousElementSibling | 一つ前の要素 | Element |
+| element.nextElementSibling | 一つ後の要素 | Element |
+
+
+### 属性操作
+| メソッド | 説明 |
+| :-- | :-- |
+| element.getAttribute(name) | 指定属性を取得 |
+| element.setAttribute(name, value) | 指定属性を設定 |
+| element.removeAttribute(name) | 指定属性を削除 |
+
 
 ## イベントを定義する `addEventListner`
 + 要素.addEventListener(イベントの種類, 処理);
